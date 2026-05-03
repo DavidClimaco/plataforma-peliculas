@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: plataforma-peliculas
+#  profiles:
+#    active: dev
+  datasource:
+    driver_class_name: org.postgresql.Driver
+    url: jdbc:postgresql://dpg-d7rbc0mgkk3c738h4sfg-a.virginia-postgres.render.com:5432/plataforma_peliculas
+    username: david
+    password: WBA823O9Ctl7D8mMrngORkv4iR024GDo
+  jpa:
+    hibernate:
+      ddl_auto: update
+#Auto start file data.sql in database
+  sql:
+    init:
+      mode: always
+
+server:
+  port: 8080
+  servlet:
+    context_path: /plataforma-peliculas/

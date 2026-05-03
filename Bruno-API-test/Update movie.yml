@@ -1,0 +1,23 @@
+info:
+  name: Update movie
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:8080/plataforma-peliculas/movies/1
+  body:
+    type: json
+    data: |-
+      {
+        "title":"Shrek",
+        "releaseDate": "2098-06-29",
+        "rating": 8.4
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

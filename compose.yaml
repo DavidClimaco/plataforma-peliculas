@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:15.3
+    restart: no
+    environment:
+      POSTGRES_DB: plataforma_peliculas
+      POSTGRES_USER: david
+      POSTGRES_PASSWORD: 123456
+    ports:
+      - "5440:5432"
+    volumes:
+      - plataforma_peliculas:/var/lib/postgresql/data
+
+volumes:
+  plataforma_peliculas:
+
